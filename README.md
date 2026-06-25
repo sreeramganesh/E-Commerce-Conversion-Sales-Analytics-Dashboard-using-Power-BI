@@ -1,0 +1,2 @@
+# E-Commerce-Conversion-Sales-Analytics-Dashboard-using-Power-BI
+Built an end-to-end Power BI dashboard using an e-commerce dataset to analyze sales performance, customer behavior, marketing effectiveness, conversion funnel, warehouse operations, and returns. Implemented data modeling, DAX, Power Query, &amp; interactive visualizations to generate actionable business insights and support data-driven decision-making.
